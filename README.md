@@ -18,7 +18,7 @@ A simple abstract frontend design built using **HTML and CSS**.
 This project was created by following an online design reference for practice.
 
 ## Deployment
-<a href="https://trisha-developer.github.io/Frontend-Projects/">Click Here!</a>
+<a href="https://dev-by-trisha.github.io/Frontend-Projects/">Click Here!</a>
 
 ## 📂 Project
 
